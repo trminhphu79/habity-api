@@ -3,6 +3,7 @@
         "src"
       ],
       "ext": "ts",
+      "exec": "ts-node --transpile-only src/main.ts",
       "execMap": {
         "ts": "ts-node"
       }

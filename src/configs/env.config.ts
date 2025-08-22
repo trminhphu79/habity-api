@@ -22,7 +22,7 @@ const configs = {
     redis: {
         host: readEnv<string>('REDIS_HOST'),
         port: readEnv<number>('REDIS_PORT'),
-        password: process.env.REDIS_PASSWORD || undefined,
+        password: readEnv<string>('REDIS_PASSWORD'),
         db: Number(process.env.REDIS_DB ?? 0)
     }
 };
